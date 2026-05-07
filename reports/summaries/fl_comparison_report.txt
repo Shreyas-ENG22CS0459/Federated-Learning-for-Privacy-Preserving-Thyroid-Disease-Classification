@@ -1,0 +1,54 @@
+======================================================================
+FEDERATED LEARNING VS BASELINE MODELS - COMPARISON REPORT
+======================================================================
+
+FEDERATED TREE RESULTS
+----------------------------------------
+  Global Test Accuracy: 0.9876 (98.76%)
+  Average Client Accuracy: 0.9876
+
+FEDERATED LEARNING CONFIGURATION
+----------------------------------------
+  Clients: 5
+  Communication Rounds: 20
+  Local Epochs per Round: 3
+  Neural Network: [128, 64]
+  Learning Rate: 0.001
+  Aggregation: weighted
+
+FEDERATED LEARNING RESULTS
+----------------------------------------
+  Global Test Accuracy: 0.9714 (97.14%)
+  Average Client Accuracy: 0.9714
+  Per-Client Accuracies:
+    Client 1: 0.9773
+    Client 2: 0.9513
+    Client 3: 0.9707
+    Client 4: 0.9772
+    Client 5: 0.9805
+
+CENTRALIZED BASELINE RESULTS
+----------------------------------------
+  Logistic Regression: 0.9369 (93.69%)
+  Random Forest: 0.9896 (98.96%)
+  SVM: 0.9466 (94.66%)
+
+LOCAL BASELINE RESULTS (AVERAGE ACROSS CLIENTS)
+----------------------------------------
+  Logistic Regression: 0.9356 ± 0.0228
+  Random Forest: 0.9857 ± 0.0033
+  SVM: 0.8686 ± 0.0592
+
+SUMMARY
+----------------------------------------
+  Best Centralized: 0.9896
+  Best Local (Avg): 0.9857
+  Federated Learning: 0.9714
+  Federated Tree: 0.9876
+
+  FL vs Best Local Avg: UNDERPERFORM (-1.43 percentage points)
+  Gap to Best Centralized: 1.82 percentage points
+  Tree Gap to Best Centralized: 0.20 percentage points
+  Tree vs Best Local Avg: OUTPERFORM (+0.19 percentage points)
+
+======================================================================

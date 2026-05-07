@@ -1,0 +1,26 @@
+age,sex,on thyroxine,query on thyroxine,on antithyroid medication,sick,pregnant,thyroid surgery,I131 treatment,query hypothyroid,query hyperthyroid,lithium,goitre,tumor,hypopituitary,psych,TSH,T3,TT4,T4U,FTI,target
+75,M,f,f,f,t,f,f,f,f,f,f,f,f,f,f,0.02,0.0,150.0,0.88,171.0,hyperthyroid
+76,F,f,f,f,f,f,f,f,t,t,f,f,f,f,f,39.0,0.0,83.0,1.18,70.0,hypothyroid
+42,F,f,f,t,f,f,f,f,f,t,f,f,f,f,f,0.025,3.1,136.0,1.0,136.0,hyperthyroid
+76,F,f,f,f,f,f,f,f,t,f,f,f,f,f,f,34.0,1.7,61.0,0.88,70.0,hypothyroid
+38,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.085,4.0,221.0,1.09,203.0,hyperthyroid
+35,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.0,0.0,226.0,0.93,243.0,hyperthyroid
+57,M,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.05,3.7,244.0,0.95,256.0,hyperthyroid
+56,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,7.9,1.2,73.0,0.8,91.0,hypothyroid
+49,M,f,f,f,f,f,f,t,f,f,f,f,f,f,f,20.0,0.0,5.0,1.0,5.0,hypothyroid
+79,M,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.0,3.1,162.0,0.78,209.0,hyperthyroid
+23,F,f,f,f,f,f,f,f,f,t,f,f,f,f,f,0.065,18.0,430.0,0.67,642.0,hyperthyroid
+68,M,f,f,f,f,f,f,f,f,f,f,f,f,f,f,1.9,2.9,90.0,1.0,90.0,normal
+31,F,f,f,f,f,t,f,f,f,f,f,f,t,f,f,0.0,2.9,159.0,1.43,111.0,hyperthyroid
+26,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,460.0,0.5,22.0,1.38,16.0,hypothyroid
+62,F,t,f,f,f,f,f,f,f,f,f,f,f,f,f,5.6,0.0,103.0,1.12,93.0,normal
+27,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.055,8.5,244.0,0.98,249.0,hyperthyroid
+69,M,f,f,f,f,f,f,f,t,f,f,f,f,f,f,24.0,0.0,75.0,0.84,89.0,hypothyroid
+38,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.0,0.0,144.0,0.94,154.0,normal
+72,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.035,4.9,192.0,1.09,176.0,hyperthyroid
+81,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,494.0,0.5,12.0,1.39,9.0,hypothyroid
+53,F,f,f,f,f,f,f,f,f,t,f,f,f,f,f,0.03,5.4,162.0,0.73,222.0,hyperthyroid
+81,F,f,f,f,f,f,f,f,f,f,f,f,f,f,f,4.3,0.4,106.0,0.68,156.0,normal
+72,M,f,f,f,f,f,f,f,f,f,f,f,f,f,f,30.0,0.6,15.0,1.48,10.0,hypothyroid
+63,F,t,f,f,f,f,f,f,f,f,f,f,f,f,f,11.0,0.0,57.0,1.0,57.0,hypothyroid
+11,M,f,f,f,f,f,f,f,f,f,f,f,f,f,f,0.2,0.0,191.0,1.23,156.0,hyperthyroid

@@ -1,0 +1,32 @@
+{
+  "configuration": {
+    "aggregation": "weighted",
+    "batch_size": 32,
+    "client_fraction": 1.0,
+    "dropout_rate": 0.3,
+    "hidden_dims": [
+      128,
+      64
+    ],
+    "learning_rate": 0.001,
+    "local_epochs": 3,
+    "num_clients": 5,
+    "num_rounds": 20
+  },
+  "results": {
+    "average_client_accuracy": 0.9713820381572823,
+    "final_global_f1_macro": 0.890121783079007,
+    "final_global_precision_macro": 0.8719671211236214,
+    "final_global_recall_macro": 0.9121749893621868,
+    "final_global_roc_auc": 0.9786876449562868,
+    "final_global_test_accuracy": 0.9713728041639558,
+    "final_global_test_loss": 0.12096209536923024,
+    "per_client_accuracy": [
+      0.9772727272727273,
+      0.9512987012987013,
+      0.9706840390879479,
+      0.9771986970684039,
+      0.9804560260586319
+    ]
+  }
+}

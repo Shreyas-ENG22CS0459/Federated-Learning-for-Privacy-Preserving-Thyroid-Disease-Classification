@@ -1,0 +1,30 @@
+{
+  "configuration": {
+    "aggregation": "weighted_soft_vote",
+    "class_weight": "balanced_subsample",
+    "client_fraction": 1.0,
+    "local_n_estimators": 120,
+    "max_depth": 16,
+    "max_features": "sqrt",
+    "max_models": 40,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "num_clients": 5,
+    "num_rounds": 8
+  },
+  "results": {
+    "average_client_accuracy": 0.9876433013240831,
+    "final_global_f1_macro": 0.9605107750341935,
+    "final_global_precision_macro": 0.9574273461699634,
+    "final_global_recall_macro": 0.9636716981827028,
+    "final_global_roc_auc": 0.99825449675654,
+    "final_global_test_accuracy": 0.9876382563435263,
+    "per_client_accuracy": [
+      0.9805194805194806,
+      0.987012987012987,
+      0.993485342019544,
+      0.990228013029316,
+      0.9869706840390879
+    ]
+  }
+}

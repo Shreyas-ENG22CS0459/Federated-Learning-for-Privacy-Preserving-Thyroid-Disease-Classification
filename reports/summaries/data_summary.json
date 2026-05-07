@@ -1,0 +1,178 @@
+{
+  "client_splits": {
+    "client_1": {
+      "class_distribution": {
+        "hyperthyroid": 49,
+        "hypothyroid": 134,
+        "normal": 1354
+      },
+      "total": 1537
+    },
+    "client_2": {
+      "class_distribution": {
+        "hyperthyroid": 48,
+        "hypothyroid": 134,
+        "normal": 1354
+      },
+      "total": 1536
+    },
+    "client_3": {
+      "class_distribution": {
+        "hyperthyroid": 48,
+        "hypothyroid": 133,
+        "normal": 1353
+      },
+      "total": 1534
+    },
+    "client_4": {
+      "class_distribution": {
+        "hyperthyroid": 48,
+        "hypothyroid": 133,
+        "normal": 1353
+      },
+      "total": 1534
+    },
+    "client_5": {
+      "class_distribution": {
+        "hyperthyroid": 48,
+        "hypothyroid": 133,
+        "normal": 1353
+      },
+      "total": 1534
+    }
+  },
+  "num_clients": 5,
+  "original_dataset": {
+    "class_distribution": {
+      "hyperthyroid": 241,
+      "hypothyroid": 667,
+      "normal": 6767
+    },
+    "total_samples": 7675
+  },
+  "smote_augmentation": {
+    "client_1": {
+      "after_smote": 3249,
+      "before_smote": 1229,
+      "class_distribution": {
+        "hyperthyroid": 1083,
+        "hypothyroid": 1083,
+        "normal": 1083
+      },
+      "synthetic_samples": 2020
+    },
+    "client_2": {
+      "after_smote": 3249,
+      "before_smote": 1228,
+      "class_distribution": {
+        "hyperthyroid": 1083,
+        "hypothyroid": 1083,
+        "normal": 1083
+      },
+      "synthetic_samples": 2021
+    },
+    "client_3": {
+      "after_smote": 3246,
+      "before_smote": 1227,
+      "class_distribution": {
+        "hyperthyroid": 1082,
+        "hypothyroid": 1082,
+        "normal": 1082
+      },
+      "synthetic_samples": 2019
+    },
+    "client_4": {
+      "after_smote": 3246,
+      "before_smote": 1227,
+      "class_distribution": {
+        "hyperthyroid": 1082,
+        "hypothyroid": 1082,
+        "normal": 1082
+      },
+      "synthetic_samples": 2019
+    },
+    "client_5": {
+      "after_smote": 3246,
+      "before_smote": 1227,
+      "class_distribution": {
+        "hyperthyroid": 1082,
+        "hypothyroid": 1082,
+        "normal": 1082
+      },
+      "synthetic_samples": 2019
+    }
+  },
+  "timestamp": "2026-05-07T21:15:54.414821",
+  "train_test_splits": {
+    "client_1": {
+      "test_class_distribution": {
+        "hyperthyroid": 10,
+        "hypothyroid": 27,
+        "normal": 271
+      },
+      "test_samples": 308,
+      "train_class_distribution": {
+        "hyperthyroid": 39,
+        "hypothyroid": 107,
+        "normal": 1083
+      },
+      "train_samples": 1229
+    },
+    "client_2": {
+      "test_class_distribution": {
+        "hyperthyroid": 10,
+        "hypothyroid": 27,
+        "normal": 271
+      },
+      "test_samples": 308,
+      "train_class_distribution": {
+        "hyperthyroid": 38,
+        "hypothyroid": 107,
+        "normal": 1083
+      },
+      "train_samples": 1228
+    },
+    "client_3": {
+      "test_class_distribution": {
+        "hyperthyroid": 9,
+        "hypothyroid": 27,
+        "normal": 271
+      },
+      "test_samples": 307,
+      "train_class_distribution": {
+        "hyperthyroid": 39,
+        "hypothyroid": 106,
+        "normal": 1082
+      },
+      "train_samples": 1227
+    },
+    "client_4": {
+      "test_class_distribution": {
+        "hyperthyroid": 9,
+        "hypothyroid": 27,
+        "normal": 271
+      },
+      "test_samples": 307,
+      "train_class_distribution": {
+        "hyperthyroid": 39,
+        "hypothyroid": 106,
+        "normal": 1082
+      },
+      "train_samples": 1227
+    },
+    "client_5": {
+      "test_class_distribution": {
+        "hyperthyroid": 9,
+        "hypothyroid": 27,
+        "normal": 271
+      },
+      "test_samples": 307,
+      "train_class_distribution": {
+        "hyperthyroid": 39,
+        "hypothyroid": 106,
+        "normal": 1082
+      },
+      "train_samples": 1227
+    }
+  }
+}

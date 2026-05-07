@@ -1,0 +1,174 @@
+{
+  "client_splits": {
+    "client_1": {
+      "class_distribution": {
+        "hyperthyroid": 6,
+        "normal": 1866
+      },
+      "total": 1872
+    },
+    "client_2": {
+      "class_distribution": {
+        "hyperthyroid": 26,
+        "hypothyroid": 121,
+        "normal": 3040
+      },
+      "total": 3187
+    },
+    "client_3": {
+      "class_distribution": {
+        "hyperthyroid": 61,
+        "hypothyroid": 42,
+        "normal": 20
+      },
+      "total": 123
+    },
+    "client_4": {
+      "class_distribution": {
+        "hyperthyroid": 139,
+        "hypothyroid": 493,
+        "normal": 1802
+      },
+      "total": 2434
+    },
+    "client_5": {
+      "class_distribution": {
+        "hyperthyroid": 9,
+        "hypothyroid": 11,
+        "normal": 39
+      },
+      "total": 59
+    }
+  },
+  "num_clients": 5,
+  "original_dataset": {
+    "class_distribution": {
+      "hyperthyroid": 241,
+      "hypothyroid": 667,
+      "normal": 6767
+    },
+    "total_samples": 7675
+  },
+  "smote_augmentation": {
+    "client_1": {
+      "after_smote": 2984,
+      "before_smote": 1497,
+      "class_distribution": {
+        "hyperthyroid": 1492,
+        "normal": 1492
+      },
+      "synthetic_samples": 1487
+    },
+    "client_2": {
+      "after_smote": 7293,
+      "before_smote": 2549,
+      "class_distribution": {
+        "hyperthyroid": 2431,
+        "hypothyroid": 2431,
+        "normal": 2431
+      },
+      "synthetic_samples": 4744
+    },
+    "client_3": {
+      "after_smote": 147,
+      "before_smote": 98,
+      "class_distribution": {
+        "hyperthyroid": 49,
+        "hypothyroid": 49,
+        "normal": 49
+      },
+      "synthetic_samples": 49
+    },
+    "client_4": {
+      "after_smote": 4326,
+      "before_smote": 1947,
+      "class_distribution": {
+        "hyperthyroid": 1442,
+        "hypothyroid": 1442,
+        "normal": 1442
+      },
+      "synthetic_samples": 2379
+    },
+    "client_5": {
+      "after_smote": 93,
+      "before_smote": 47,
+      "class_distribution": {
+        "hyperthyroid": 31,
+        "hypothyroid": 31,
+        "normal": 31
+      },
+      "synthetic_samples": 46
+    }
+  },
+  "timestamp": "2026-05-07T21:19:06.304835",
+  "train_test_splits": {
+    "client_1": {
+      "test_class_distribution": {
+        "hyperthyroid": 1,
+        "normal": 374
+      },
+      "test_samples": 375,
+      "train_class_distribution": {
+        "hyperthyroid": 5,
+        "normal": 1492
+      },
+      "train_samples": 1497
+    },
+    "client_2": {
+      "test_class_distribution": {
+        "hyperthyroid": 5,
+        "hypothyroid": 24,
+        "normal": 609
+      },
+      "test_samples": 638,
+      "train_class_distribution": {
+        "hyperthyroid": 21,
+        "hypothyroid": 97,
+        "normal": 2431
+      },
+      "train_samples": 2549
+    },
+    "client_3": {
+      "test_class_distribution": {
+        "hyperthyroid": 12,
+        "hypothyroid": 9,
+        "normal": 4
+      },
+      "test_samples": 25,
+      "train_class_distribution": {
+        "hyperthyroid": 49,
+        "hypothyroid": 33,
+        "normal": 16
+      },
+      "train_samples": 98
+    },
+    "client_4": {
+      "test_class_distribution": {
+        "hyperthyroid": 28,
+        "hypothyroid": 99,
+        "normal": 360
+      },
+      "test_samples": 487,
+      "train_class_distribution": {
+        "hyperthyroid": 111,
+        "hypothyroid": 394,
+        "normal": 1442
+      },
+      "train_samples": 1947
+    },
+    "client_5": {
+      "test_class_distribution": {
+        "hyperthyroid": 2,
+        "hypothyroid": 2,
+        "normal": 8
+      },
+      "test_samples": 12,
+      "train_class_distribution": {
+        "hyperthyroid": 7,
+        "hypothyroid": 9,
+        "normal": 31
+      },
+      "train_samples": 47
+    }
+  }
+}

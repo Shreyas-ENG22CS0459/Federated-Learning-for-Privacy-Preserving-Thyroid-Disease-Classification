@@ -1,0 +1,126 @@
+# Federated Learning Thyroid Classification - Configuration
+# =========================================================
+
+# Data Configuration
+data:
+  raw_path: "data/raw/thyroid0387.data"
+  processed_path: "data/processed/cleaned_dataset.csv"
+  splits_dir: "data/splits"
+  num_clients: 5
+  test_size: 0.2 # Train/test split ratio
+  random_seed: 42
+  target_column: "target"
+  partitioning:
+    strategy: "iid" # "iid" or "dirichlet"
+    dirichlet_alpha: 0.5
+    min_samples_per_client: 25
+    min_classes_per_client: 2
+    max_split_retries: 200
+
+# Feature Configuration
+features:
+  categorical:
+    - "sex"
+    - "on thyroxine"
+    - "query on thyroxine"
+    - "on antithyroid medication"
+    - "sick"
+    - "pregnant"
+    - "thyroid surgery"
+    - "I131 treatment"
+    - "query hypothyroid"
+    - "query hyperthyroid"
+    - "lithium"
+    - "goitre"
+    - "tumor"
+    - "hypopituitary"
+    - "psych"
+  numeric:
+    - "age"
+    - "TSH"
+    - "T3"
+    - "TT4"
+    - "T4U"
+    - "FTI"
+
+# SMOTE-NC Configuration
+smote:
+  k_neighbors: 5
+  sampling_strategy: "auto" # Balance all classes to majority
+
+# Model Configuration
+models:
+  logistic_regression:
+    max_iter: 1000
+    random_state: 42
+    class_weight: "balanced"
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+    random_state: 42
+    class_weight: "balanced"
+    n_jobs: -1
+  svm:
+    kernel: "rbf"
+    C: 1.0
+    random_state: 42
+    class_weight: "balanced"
+    probability: true
+
+# Training Configuration
+training:
+  cross_validation_folds: 5
+  metrics:
+    - "accuracy"
+    - "precision_macro"
+    - "recall_macro"
+    - "f1_macro"
+    - "roc_auc_ovr"
+
+# Federated Learning Configuration
+federated:
+  # FL Architecture
+  num_rounds: 20 # Number of federated communication rounds
+  local_epochs: 3 # Local training epochs per round
+  client_fraction: 1.0 # Fraction of clients to sample per round (1.0 = all clients)
+
+  # Neural Network Architecture
+  hidden_dims: [128, 64] # Hidden layer dimensions
+  dropout_rate: 0.3 # Dropout rate for regularization
+
+  # Optimization
+  learning_rate: 0.001 # Client learning rate
+  batch_size: 32 # Local training batch size
+  weight_decay: 0.0001 # L2 regularization
+
+  # Aggregation
+  aggregation: "weighted" # "fedavg" or "weighted" (weighted by sample count)
+
+  # Evaluation
+  eval_interval: 1 # Evaluate global model every N rounds
+
+# Federated Tree Configuration
+federated_tree:
+  # FL coordination
+  num_rounds: 8 # More rounds improve model diversity in ensemble
+  client_fraction: 1.0 # Fraction of clients selected per round
+  eval_interval: 1 # Evaluate every N rounds
+
+  # Local tree learner (per selected client per round)
+  local_n_estimators: 120
+  max_depth: 16
+  min_samples_split: 2
+  min_samples_leaf: 1
+  max_features: "sqrt"
+  class_weight: "balanced_subsample"
+
+  # Aggregation and ensemble maintenance
+  aggregation: "weighted_soft_vote" # "weighted_soft_vote" or "uniform_soft_vote"
+  max_models: 40 # Keep latest N local forests in global ensemble
+
+# Output Configuration
+output:
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  summaries_dir: "reports/summaries"
+  models_dir: "models"

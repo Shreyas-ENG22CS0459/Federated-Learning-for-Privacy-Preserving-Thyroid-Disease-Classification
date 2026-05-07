@@ -1,0 +1,143 @@
+{
+  "centralized": {
+    "Logistic Regression": {
+      "accuracy": 0.9570592062459337,
+      "f1_macro": 0.84746982491367,
+      "precision_macro": 0.7985182641253511,
+      "recall_macro": 0.9212100628468972,
+      "roc_auc": 0.9716522506274864
+    },
+    "Random Forest": {
+      "accuracy": 0.9856864020819779,
+      "f1_macro": 0.9386985995153814,
+      "precision_macro": 0.9132914314122368,
+      "recall_macro": 0.9677941779417795,
+      "roc_auc": 0.9985590766110978
+    },
+    "SVM": {
+      "accuracy": 0.9459986987638256,
+      "f1_macro": 0.8280234741834094,
+      "precision_macro": 0.8041721348547872,
+      "recall_macro": 0.8587737052743663,
+      "roc_auc": 0.9654693841659462
+    }
+  },
+  "clients": {
+    "client_1": {
+      "Logistic Regression": {
+        "accuracy": 0.9893333333333333,
+        "f1_macro": 0.6639784946236559,
+        "precision_macro": 0.6,
+        "recall_macro": 0.9946524064171123,
+        "roc_auc": 1.0
+      },
+      "Random Forest": {
+        "accuracy": 0.9946666666666667,
+        "f1_macro": 0.49866310160427807,
+        "precision_macro": 0.49866310160427807,
+        "recall_macro": 0.49866310160427807,
+        "roc_auc": 0.9946524064171123
+      },
+      "SVM": {
+        "accuracy": 0.992,
+        "f1_macro": 0.697986577181208,
+        "precision_macro": 0.625,
+        "recall_macro": 0.9959893048128342,
+        "roc_auc": 1.0
+      }
+    },
+    "client_2": {
+      "Logistic Regression": {
+        "accuracy": 0.9670846394984326,
+        "f1_macro": 0.7563057602581433,
+        "precision_macro": 0.6931836279662367,
+        "recall_macro": 0.9217980295566502,
+        "roc_auc": 0.980481405258069
+      },
+      "Random Forest": {
+        "accuracy": 0.987460815047022,
+        "f1_macro": 0.9022478491671243,
+        "precision_macro": 0.8523779251051978,
+        "recall_macro": 0.9689381499726327,
+        "roc_auc": 0.9993359487318808
+      },
+      "SVM": {
+        "accuracy": 0.9561128526645768,
+        "f1_macro": 0.6728801169590642,
+        "precision_macro": 0.6496070970947412,
+        "recall_macro": 0.7056787082649151,
+        "roc_auc": 0.9362453456760266
+      }
+    },
+    "client_3": {
+      "Logistic Regression": {
+        "accuracy": 0.92,
+        "f1_macro": 0.8796296296296297,
+        "precision_macro": 0.8796296296296297,
+        "recall_macro": 0.8796296296296297,
+        "roc_auc": 0.9732142857142856
+      },
+      "Random Forest": {
+        "accuracy": 0.96,
+        "f1_macro": 0.939047619047619,
+        "precision_macro": 0.9743589743589745,
+        "recall_macro": 0.9166666666666666,
+        "roc_auc": 1.0
+      },
+      "SVM": {
+        "accuracy": 0.84,
+        "f1_macro": 0.7697354497354496,
+        "precision_macro": 0.7891737891737892,
+        "recall_macro": 0.7592592592592592,
+        "roc_auc": 0.9196937321937323
+      }
+    },
+    "client_4": {
+      "Logistic Regression": {
+        "accuracy": 0.9404517453798767,
+        "f1_macro": 0.8671620820935432,
+        "precision_macro": 0.8442070275403609,
+        "recall_macro": 0.8975108225108226,
+        "roc_auc": 0.9742165356003537
+      },
+      "Random Forest": {
+        "accuracy": 0.9856262833675564,
+        "f1_macro": 0.9593654243799965,
+        "precision_macro": 0.9581668656320468,
+        "recall_macro": 0.9605820105820105,
+        "roc_auc": 0.9977855096544305
+      },
+      "SVM": {
+        "accuracy": 0.8850102669404517,
+        "f1_macro": 0.812371351932383,
+        "precision_macro": 0.806577671940711,
+        "recall_macro": 0.8273448773448774,
+        "roc_auc": 0.946108044526238
+      }
+    },
+    "client_5": {
+      "Logistic Regression": {
+        "accuracy": 0.9166666666666666,
+        "f1_macro": 0.8692810457516339,
+        "precision_macro": 0.9629629629629629,
+        "recall_macro": 0.8333333333333334,
+        "roc_auc": 0.9083333333333333
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "f1_macro": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "roc_auc": 1.0
+      },
+      "SVM": {
+        "accuracy": 0.75,
+        "f1_macro": 0.5029239766081871,
+        "precision_macro": 0.5757575757575758,
+        "recall_macro": 0.5,
+        "roc_auc": 0.8375
+      }
+    }
+  },
+  "timestamp": "2026-05-07T21:19:35.966982"
+}
